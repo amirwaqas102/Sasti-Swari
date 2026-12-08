@@ -1,0 +1,83 @@
+{
+  "project_info": {
+    "project_number": "1018979023382",
+    "firebase_url": "https://indrive-97342-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "indrive-97342",
+    "storage_bucket": "indrive-97342.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1018979023382:android:a197bdd874bfe5a9051337",
+        "android_client_info": {
+          "package_name": "pk.sastisawari.driver"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1018979023382-uedo5kc83ot65r4sn0d62a66ti6icgvt.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB_HwfnkBXt-13QacexO267YwZN4Iq5d1w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1018979023382-uedo5kc83ot65r4sn0d62a66ti6icgvt.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1018979023382-8s8mauufdujberie05f7t3ls3414um1f.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "pk.sastisawari.user"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1018979023382:android:5bb8b1a3b37cfc65051337",
+        "android_client_info": {
+          "package_name": "pk.sastisawari.user"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1018979023382-uedo5kc83ot65r4sn0d62a66ti6icgvt.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB_HwfnkBXt-13QacexO267YwZN4Iq5d1w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1018979023382-uedo5kc83ot65r4sn0d62a66ti6icgvt.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1018979023382-8s8mauufdujberie05f7t3ls3414um1f.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "pk.sastisawari.user"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
